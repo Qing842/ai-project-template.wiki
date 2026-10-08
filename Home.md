@@ -6,9 +6,9 @@
 
 ## 验收记录
 
-- [[2026-10-08 · AI 规范执行验收](https://github.com/Qing842/ai-project-template/wiki/AI-%E8%A7%84%E8%8C%83%E6%89%A7%E8%A1%8C%E9%AA%8C%E6%94%B6%EF%BC%882026%E2%80%9010%E2%80%9008%EF%BC%89)](AI-规范执行验收（2026‐10‐08）)
+- [2026-10-08 · AI 规范执行验收](https://github.com/Qing842/ai-project-template/wiki/AI-%E8%A7%84%E8%8C%83%E6%89%A7%E8%A1%8C%E9%AA%8C%E6%94%B6%EF%BC%882026%E2%80%9010%E2%80%9008%EF%BC%89)
 
 ## 相关链接
 
-- [[项目仓库](https://github.com/Qing842/ai-project-template)](https://github.com/Qing842/ai-project-template)
-- [[项目 README](https://github.com/Qing842/ai-project-template/blob/main/README.md)](https://github.com/Qing842/ai-project-template/blob/main/README.md)
+- [项目仓库](https://github.com/Qing842/ai-project-template)
+- [项目 README](https://github.com/Qing842/ai-project-template/blob/main/README.md)
